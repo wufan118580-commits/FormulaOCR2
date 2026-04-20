@@ -1,0 +1,9 @@
+PyQt6>=6.5.0
+Pillow>=10.0.0
+pynput>=1.7.6
+screeninfo>=1.2.0
+requests>=2.31.0
+numpy>=1.24.0
+latex2sympy2>=1.8.0
+# 可选：用于 Linux 截图工具
+# gnome-screenshot, spectacle, grim, slurp 等需要系统安装
